@@ -20,7 +20,7 @@ module "cos" {
   resource_group_id      = module.resource_group.resource_group_id
   region                 = var.region
   cos_instance_name      = "${var.prefix}-cos"
-  resource_tags          = var.resource_tags
+  resource_tags          = concat(var.resource_tags, ["da-release-poc"])
   bucket_name            = "${var.prefix}-bucket"
   kms_encryption_enabled = false
 }
