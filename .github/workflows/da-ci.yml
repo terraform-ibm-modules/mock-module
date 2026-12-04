@@ -14,7 +14,7 @@ on:
       - '.catalog-onboard-pipeline.yaml'
       - 'catalogValidationValues.json.template'
       - 'tests/da_pr_test.go'
-      - '.releaserc-da'
+      - '.releaserc-da.json'
   issue_comment:
     types:
       - created
