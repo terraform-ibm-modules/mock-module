@@ -9,6 +9,13 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'solutions/**'
+      - 'ibm_catalog.json'
+      - '.catalog-onboard-pipeline.yaml'
+      - 'catalogValidationValues.json.template'
+      - '.releaserc-da.json'
+      - 'tests/da_pr_test.go'
 
 jobs:
   call-terraform-release-pipeline:
