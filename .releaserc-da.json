@@ -1,12 +1,6 @@
 {
   "tagFormat": "da-v${version}",
-  "branches": [
-    "main",
-    {
-      "name": "poc/da-lifecycle-separation",
-      "prerelease": "poc"
-    }
-  ],
+  "branches": ["main"],
   "plugins": [
     "@semantic-release/commit-analyzer",
     "@semantic-release/release-notes-generator",
