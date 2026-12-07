@@ -16,6 +16,8 @@ on:
       - 'catalogValidationValues.json.template'
       - '.releaserc-da.json'
       - 'tests/da_pr_test.go'
+      - '.github/workflows/da-ci.yml'
+      - '.github/workflows/da-release.yml'
 
 jobs:
   call-terraform-release-pipeline:
