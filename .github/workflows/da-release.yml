@@ -53,5 +53,4 @@ jobs:
           CATALOG_TEKTON_WEBHOOK_TOKEN: ${{ secrets.DA_CATALOG_TEKTON_WEBHOOK_TOKEN || secrets.CATALOG_TEKTON_WEBHOOK_TOKEN }}
           CATALOG_PUBLISH_APIKEY: ${{ secrets.DA_CATALOG_PUBLISH_APIKEY || secrets.CATALOG_PUBLISH_APIKEY }}
           CATALOG_VALIDATION_APIKEY: ${{ secrets.DA_CATALOG_VALIDATION_APIKEY || secrets.CATALOG_VALIDATION_APIKEY }}
-        run: |
-          run: npx semantic-release --config ./.releaserc-da.json --dry-run --debug
+        run: npx semantic-release --config ./.releaserc-da.json --dry-run --debug
