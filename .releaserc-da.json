@@ -1,5 +1,5 @@
 {
-  "tagFormat": "da-v${version}",
+  "tagFormat": "v${version}-da",
   "branches": ["main"],
   "plugins": [
     "@semantic-release/commit-analyzer",
@@ -20,7 +20,7 @@
     [
       "@semantic-release/exec",
       {
-        "publishCmd": "./ci/trigger-catalog-onboarding-pipeline.sh --version=da-v${nextRelease.version}"
+        "publishCmd": "./ci/trigger-catalog-onboarding-pipeline.sh --version=v${nextRelease.version}-da"
       }
     ]
   ]
