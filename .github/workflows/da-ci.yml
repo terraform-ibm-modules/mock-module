@@ -9,6 +9,7 @@ permissions:
 on:
   pull_request:
     paths:
+      - '*.tf'
       - 'solutions/**'
       - 'ibm_catalog.json'
       - '.catalog-onboard-pipeline.yaml'
