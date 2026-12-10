@@ -1,3 +1,5 @@
+# DA-only change used to verify that a change under solutions/ releases only the DA.
+
 ##############################################################################
 # Resource Group
 ##############################################################################
