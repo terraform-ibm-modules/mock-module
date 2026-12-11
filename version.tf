@@ -1,3 +1,5 @@
+# Comment-only change used to verify that a chore: commit on a root .tf file triggers both workflows but releases nothing.
+
 terraform {
   required_version = ">= 1.9.0"
   required_providers {
