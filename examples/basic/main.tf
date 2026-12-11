@@ -1,4 +1,3 @@
-# Comment-only change used to verify that a fix: commit touching only examples/** releases only the module.
 
 ##############################################################################
 # Resource Group
