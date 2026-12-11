@@ -1,3 +1,4 @@
+#testing 
 ##############################################################################
 # Resource Group
 # (if var.resource_group is null, create a new RG using var.prefix)
