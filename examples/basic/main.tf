@@ -1,3 +1,5 @@
+# Comment-only change used to verify that a fix: commit touching only examples/** releases only the module.
+
 ##############################################################################
 # Resource Group
 # (if var.resource_group is null, create a new RG using var.prefix)
