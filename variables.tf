@@ -1,3 +1,5 @@
+# Module-only change used to verify that a module change triggers both the module and DA releases.
+
 variable "name" {
   description = "Name of the SSH Key."
   type        = string

@@ -9,14 +9,12 @@ permissions:
 on:
   pull_request:
     paths:
+      - '*.tf'
       - 'solutions/**'
       - 'ibm_catalog.json'
       - '.catalog-onboard-pipeline.yaml'
-      - 'catalogValidationValues.json.template'
       - 'tests/da_pr_test.go'
-      - '.releaserc-da.json'
       - '.github/workflows/da-ci.yml'
-      - '.github/workflows/da-release.yml'
   issue_comment:
     types:
       - created

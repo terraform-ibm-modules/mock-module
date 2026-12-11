@@ -11,12 +11,10 @@ on:
     branches:
       - main
     paths:
+      - '*.tf'
       - 'solutions/**'
       - 'ibm_catalog.json'
       - '.catalog-onboard-pipeline.yaml'
-      - 'catalogValidationValues.json.template'
-      - '.releaserc-da.json'
-      - '.github/workflows/da-release.yml'
   workflow_dispatch:
 
 jobs:

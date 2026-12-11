@@ -1,3 +1,5 @@
+<!-- README-only change used to verify that a docs: commit starts only the module release pipeline and releases nothing. -->
+
 <!-- Update the title to match the module name and add a description -->
 # Mock Module (NOT FOR GENERAL CONSUMPTION)
 
