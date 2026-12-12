@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4.4.0
+        uses: actions/checkout@v7.0.1
         with:
           fetch-depth: 0
           submodules: recursive
@@ -33,9 +33,9 @@ jobs:
         run: cp .releaserc-da.json .releaserc
 
       - name: Setup Node.js for Semantic Release
-        uses: actions/setup-node@v4.4.0
+        uses: actions/setup-node@v7.2.0
         with:
-          node-version: 20.20.2
+          node-version: 26.15.0
 
       - name: Install Semantic Release & Plugins
         run: |
