@@ -1,3 +1,5 @@
+# Comment-only change used to verify that two fix: PRs merged close together release in order without tag conflicts.
+
 locals {
   resource_group_id = var.resource_group_id != null ? var.resource_group_id : "null"
   tags              = var.tags != null ? join(",", var.tags) : "none"
