@@ -74,4 +74,3 @@ jobs:
           echo "Version: v${SEMVER_VERSION}-da"
           git tag "v${SEMVER_VERSION}-da" "v${SEMVER_VERSION}-da" -f -s -m "Sign Tag"
           git push origin "v${SEMVER_VERSION}-da" -f
-
