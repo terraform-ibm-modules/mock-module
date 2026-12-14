@@ -1,4 +1,4 @@
-# DA-only change used to verify that a change under solutions/ releases only the DA.
+# DA-only change used to verify that a change under solutions/ releases only the DA with a signed tag.
 
 ##############################################################################
 # Resource Group
